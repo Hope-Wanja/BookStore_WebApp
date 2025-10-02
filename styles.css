@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    padding: 20px;
+    background-color: lightblue;
+}
+header {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+#bookTable {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+#bookTable th, #bookTable td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+#bookTable th {
+    background-color: #f4f4f4;
+}
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #218838;
+}

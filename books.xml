@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+    <book id="B001">
+        <title>Introduction to JavaScript</title>
+        <author>John Doe</author>
+        <price>29.99</price>
+        <genre>Programming</genre>
+    </book>
+    <book id="B002">
+        <title>Web Development Essentials</title>
+        <author>Jane Smith</author>
+        <price>34.99</price>
+        <genre>Web Design</genre>
+    </book>
+    <book id="B003">
+        <title>Mastering XML</title>
+        <author>Emily White</author>
+        <price>24.99</price>
+        <genre>Data</genre>
+    </book>
+    <book id="B004">
+        <title>The Art of Thinking Clearly</title>
+        <author>Rolf Dobelli</author>
+        <price>26.99</price>
+        <genre>Nonfiction</genre>
+    </book>
+    <book id="B005">
+        <title>How to Make Money in Stocks</title>
+        <author>William J.O'Neil</author>
+        <price>64.99</price>
+        <genre>Finance</genre>
+    </book>
+    <book id="B006">
+        <title>The Mountain Is You</title>
+        <author>Brianna West</author>
+        <price>44.99</price>
+        <genre>Nonfiction</genre>
+    </book>
+    <book id="B006">
+        <title>The Seven Husbands of Evelyn Hugo</title>
+        <author>Taylor Jenkins Reid</author>
+        <price>42.99</price>
+        <genre>Novel</genre>
+    </book>
+    <book id="B007">
+        <title>Me Before You</title>
+        <author>Jojo Moyes</author>
+        <price>30.99</price>
+        <genre>Novel</genre>
+    </book>
+</bookstore>
